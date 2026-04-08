@@ -1,0 +1,12 @@
+package com.example.demo.dto;
+
+import lombok.Data;
+
+@Data
+public class DtoUser {
+    private Long id;
+    private String firstName;
+    private String lastName;
+    private String email;
+    private int age;
+}
